@@ -1,0 +1,1002 @@
+[
+    {
+        "faq_id": "q-1-1",
+        "question": "1.1 what is the vicharanashala internship?",
+        "answer": "\u00a7\na two-month, full-time engagement at the vicharanashala lab, a research lab at iit ropar. you will work on a real open-source project under a mentor, after a short training phase tailored to where you already are. the internship is free \u2014 we do not charge, and the work is real.",
+        "section": "1",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-1-2",
+        "question": "1.2 what is vins?",
+        "answer": "\u00a7\nvins is the vicharanashala internship \u2014 an online programme open to anyone who clears our interview. the work is real open-source contribution under a mentor, the certificate is from the vicharanashala lab for education design at iit ropar, and the programme itself is free (we charge nothing). there is no stipend.\nif you are seeing a yellow vins panel on your result page, you are selected.",
+        "section": "1",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-1-3",
+        "question": "1.3 what are the phases of vins, and what do the badges mean?",
+        "answer": "\u00a7\nvins is structured as four phases. each one is marked by a badge \u2014 a small token of where you are in the journey.\n\ud83e\udd49 bronze (phase 1) \u2014 a short training period at the start, planned\n  around what you already know. if you arrive already comfortable with the   basics, your mentor may skip bronze and put you straight on to the project.\n\ud83e\udd48 silver (phase 2) \u2014 the main work. you contribute to a real\n  open-source project under a vicharanashala mentor. finishing bronze and   silver completes your internship and earns the certificate.\n\ud83e\udd47 gold (phase 3) \u2014 a recognition awarded during silver if your\n  contribution stands on its own as a meaningful feature, not just a small   fix.\n\ud83c\udfc6 platinum (phase 4) \u2014 a standing invitation to come back and visit\n  the lab \u2014 a short trip \u2014 any time during the year after your internship   ends. we help with travel through a small visit stipend.\nmost interns finish at bronze + silver, and that is exactly what the certificate is for. gold and platinum are extras you can pick up if your work makes the case for them. either way, you walk away with a real open-source contribution to your name and a mentor who knows you well.",
+        "section": "1",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-1-4",
+        "question": "1.4 who is the internship for?",
+        "answer": "are alumni eligible? \u00a7\nthe internship is for currently-enrolled students at any college or university \u2014 undergraduate, postgraduate, or doctoral. the noc requirement is the practical reflection of this: we ask for institutional consent that you can commit your time to this internship.\ncandidates who have already graduated and are not currently enrolled in any programme are not eligible for this cycle. if you re-enrol later (higher studies, etc.), you are very welcome to apply again in a future cycle.",
+        "section": "1",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-1-5",
+        "question": "1.5 is this the same as iit ropar's official summer research internship?",
+        "answer": "\u00a7\nno. summership 2026 is a vled lab initiative. the certificate is issued by the vicharanashala lab for education design, not centrally by the institute. iit ropar runs a separate institutional summer research internship through its own office. do not represent summership 2026 as equivalent to that programme.",
+        "section": "1",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-1-6",
+        "question": "1.6 i have to attend my class tomorrow/today/some day \u2014 can i take leave?",
+        "answer": "\u00a7\nleave is not permitted. if you are also attending classes or exams, you will be relieved from the internship immediately and will need to join the next batch when it starts.",
+        "section": "1",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-2-1",
+        "question": "2.1 when can i start?",
+        "answer": "\u00a7\nyou can start any time in 2026 \u2014 vins is flexible on the start date \u2014 but there are two things you must hold in mind together, and one strong recommendation.\nthe hard rule. your internship must finish by 31 december 2026. that date is non-negotiable. whatever start you pick, your end date (your start + 2 months, with up to 1 month grace) must land on or before 31 december 2026. so while there is no last date to opt in, there is absolutely a last date to finish.\nthe strong recommendation: start as soon as possible. the earlier you join, the more of the may\u2013july main cohort you catch \u2014 and three things make starting earlier materially better than starting later:\ncohort networking. the batch goes through bronze together \u2014\n  peer discussions, parallel problem-solving, and lasting   connections happen during this window. later in the year the   cohort disperses and late starters are largely solo.\nta support is concentrated in may\u2013july. tas are full-time\n  during this window. after this they return to their own college   work and bandwidth is materially thinner.\ntraining rolls out with the cohort, not piecemeal \u2014 you get\n  the material with the discussion around it, not as a static   document.\nif starting now is genuinely impossible for you (exams, other unavoidable commitments), you can begin later and still complete and earn the certificate \u2014 but be honest with yourself: the cohort effect and support will be lighter, and the december cap means a late start leaves no room for slippage.",
+        "section": "2",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-2-2",
+        "question": "2.2 how long is the internship?",
+        "answer": "\u00a7\ntwo months from your chosen start date, with an optional one-month grace period if you need it. end must land on or before 31 december 2026.",
+        "section": "2",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-2-3",
+        "question": "2.3 can i start in july, august or later if i have exams now?",
+        "answer": "\u00a7\nyes \u2014 but only if your exams genuinely make an earlier start impossible. wait until your exams are done, then opt in and start. do not attempt to juggle this internship with ongoing exams. make sure your chosen start date plus 2 months (or 3 with grace) lands on or before 31 december 2026.",
+        "section": "2",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-2-4",
+        "question": "2.4 can i start with the cohort and take a relaxation during my exam window?",
+        "answer": "\u00a7\nno. this is not an arrangement we offer.\nvins is a full-attention internship \u2014 six to ten hours a day, sometimes more. splitting that with college exams damages both sides: the project loses momentum, the exams suffer, and the mentor invests in someone who can only half-engage. we have seen this fail enough times to be firm.\nif your exams fall inside the cohort duration, defer your start to after your exams end, opt in then, and run the internship at full attention. the certificate and project pathway are the same.\na note on consequences. if we later learn that a candidate was sitting college exams during their internship period, we reserve the right to terminate the internship or withhold the certificate at any time \u2014 including after the internship has otherwise been completed.",
+        "section": "2",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-2-5",
+        "question": "2.5 can i take leave or get an exemption during the internship for an exam scheduled in june?",
+        "answer": "\u00a7\nthe attendance rule is firm \u2014 the 55-day continuous window is a non-negotiable part of the internship, and we cannot offer an exemption for an exam during this period. the policy exists because split attention genuinely damages both your exam preparation and your internship work.",
+        "section": "2",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-2-6",
+        "question": "2.6 are orientation session recordings shared with interns, and can project or group assignments be changed after watching them?",
+        "answer": "\u00a7\nrecordings of the sessions will not be provided. however, we may provide access to an abridged version of a talk or session if we consider it important. we do not guarantee this for every session.",
+        "section": "2",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-3-1",
+        "question": "3.1 what dates do i put on the noc?",
+        "answer": "\u00a7\ndefault: your chosen start date \u2192 your start + 2 months\n  (with up to 1 month grace), ensuring the end date is on or before   31 december 2026. pick the earliest start date you can realistically   make \u2014 the may\u2013july summer window is the main cohort.\nif the noc will be signed on a specific later date, pick a start\n  date after the signature date.",
+        "section": "3",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-3-2",
+        "question": "3.2 who can sign the noc?",
+        "answer": "\u00a7\nany authorised signatory at your college: hod, acting hod (during holidays), principal, dean, director, or training & placement officer. for dual-degree students, either institution can sign \u2014 pick whichever is easier. for iitm bs online degree (standalone) students, any officer from the bs office can sign.",
+        "section": "3",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-3-3",
+        "question": "3.3 when do i submit the noc?",
+        "answer": "is the deadline hard? \u00a7\nthere is no specific calendar cut-off date by which the noc must be uploaded \u2014 but your internship cannot formally begin until your official institutional noc has been uploaded and validated by us. so submit your signed noc as early as possible and join the current summer cohort.\nif you are on vins you can technically upload your noc and start later in the year, but we strongly do not recommend it \u2014 by then your mentor may already be busy with other work, you will not get to network properly with the rest of the cohort, and the cohort + ta support that make this internship genuinely good are concentrated during the summer window. submit early, start as soon as possible, and you will get the full version of the experience.",
+        "section": "3",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-3-4",
+        "question": "3.4 what format should i use?",
+        "answer": "do i need to design it myself? \u00a7\nno \u2014 we provide a printable noc format. once your result is out and you log in to samagama.in, you will see a download blank noc button on your dashboard. take a printout, get it physically signed and stamped by your authorised signatory, scan it, and upload the signed pdf using the upload signed noc button (also on the dashboard). you do not need to draft anything yourself, and you do not need college letterhead \u2014 the format we provide is the canonical layout.",
+        "section": "3",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-3-5",
+        "question": "3.5 what if my college / program chair gives me an noc in their own format?",
+        "answer": "\u00a7\na college's own noc format is acceptable, as long as all of the required entries are present on it:\nthe signing authority's (hod / dean / program chair / principal) handwritten signature \u2014 this is the most important itemthe signing authority's name, designation, official email address, and phone number (we cross-check with that person to verify the signature is genuine)your full name and the internship period (start and end dates)your signature\nif your college's format does not include a place for your signature, sign clearly and prominently anywhere on the document before uploading. with those entries present, you do not need to switch to our printable format. an noc missing any of them is incomplete and will be returned for correction.",
+        "section": "3",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-3-6",
+        "question": "3.6 does it need to be signed by hand?",
+        "answer": "\u00a7\nyes. three things are required, all on the noc format we provide:\nthe authorised signatory's handwritten signaturethe institutional rubber stamp / seal applied in the designated areathe signatory's email address filled in the designated field \u2014 we automatically cross-check with that person to verify the signature is genuine\ndigital signatures are not accepted. the only path is a physically-signed printout uploaded by you from the dashboard (see \u00a73.8).",
+        "section": "3",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-3-7",
+        "question": "3.7 can my hod email the noc instead of uploading it?",
+        "answer": "\u00a7\nno. your noc must be uploaded by you, the student, from your dashboard \u2014 we no longer accept nocs sent by email.\nwe previously offered an email-forward path where your hod emailed the noc to us. that option has been retired. nocs emailed to us \u2014 whether by you or by your hod \u2014 will not be processed.\nthe only accepted way to submit your noc is to download the format, get it signed by the appropriate authority at your institution, and upload the signed pdf yourself from your dashboard (see \u00a73.8). if your college gives you a signed noc in their own format, that is fine (see \u00a73.5) \u2014 you still upload it yourself as a pdf.",
+        "section": "3",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-3-8",
+        "question": "3.8 how do i download and upload the noc?",
+        "answer": "\u00a7\nboth happen on your dashboard at samagama.in once your result is out. you will see a noc section with two buttons in three places (all backed by the same endpoints \u2014 use whichever is convenient):\na compact pill in the dark header bar at the top of every screen.a standalone noc card on the dashboard, between the results card and\n   the talk-to-yaksha button.\na noc section at the bottom of your full result message itself.\nthe two buttons:\ndownload blank noc \u2014 saves the printable noc format pdf.upload signed noc (pdf) \u2014 opens a file picker; the file must be a\n  pdf of at most 1 mb. confirmation appears on the same card once the   upload is received.\nthe chat surface no longer carries any noc affordance \u2014 please use the dashboard buttons. if you can't see the buttons, make sure you are logged in as the email that received the result, and that your result has been released.",
+        "section": "3",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-3-9",
+        "question": "3.9 what if my noc is not formally verified?",
+        "answer": "\u00a7\nnoc verification takes time \u2014 typically anywhere between an hour and one full working day from the moment you upload.\nyour offer letter is issued automatically once your signed institutional noc is uploaded and validated \u2014 there is no faster route. (the earlier self-declaration / provisional-offer option was retired on 2026-05-27 and is no longer accepted.) please upload your signed noc as early as you can so your start is not delayed.",
+        "section": "3",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-3-10",
+        "question": "3.10 my online course (masai, nptel, coursera, etc.) won't issue an noc. what do i do?",
+        "answer": "\u00a7\nthe internship is open only to candidates currently enrolled in a full-time degree programme at a recognised college or university. online-only courses \u2014 masai institute, nptel / mooc enrolments, coursera, udacity, bootcamps, and similar \u2014 do not by themselves make a candidate eligible.\nif you are concurrently enrolled in a full-time degree programme alongside the online course, please obtain a no due / no objection certificate from that college (department, dean's office, or principal) and upload it via the noc upload flow on your dashboard.\nif your only current academic engagement is the online course and you are not concurrently enrolled in a full-time degree programme, the internship is not open to you in this cycle. we would warmly welcome you to apply again in a future cycle once you are enrolled in a full-time programme.",
+        "section": "3",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-3-11",
+        "question": "3.11 my hod/college official wants written confirmation before signing my noc. what do i show them?",
+        "answer": "\u00a7\nyour selection is already confirmed the moment your yellow vins (or green vise) result panel appears on your samagama.in dashboard \u2014 that is the official confirmation of your selection, and it is what your hod should sign your noc on the basis of.\nthere is no separate written confirmation letter or other proof-of-selection document issued before the noc step \u2014 and none can be sent on request. (the selection-confirmation letter and the self-declaration / provisional-offer route have both been discontinued.) your offer letter is issued only after your signed noc is uploaded and validated, so it is not available beforehand.\nif your college will not sign without something in hand, show them your vins result panel on the dashboard as evidence of selection \u2014 that is the confirmation we provide.",
+        "section": "3",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-3-12",
+        "question": "3.12 can prof. sudarshan iyengar or a faculty member from iit ropar sign my noc for the internship?",
+        "answer": "\u00a7\nyour noc must be signed by an authorised signatory at the institution where you are enrolled as a student \u2014 such as your hod, dean, principal, or training & placement officer. sudarshan iyengar is a faculty member at iit ropar and is not the authorised signatory for the iit ropar/masai online aiml programme. he cannot sign your noc in a personal capacity. regarding eligibility: the internship is open to candidates currently enrolled in a ug/pg/diploma programme at a recognised college or university. an online-only certification course (even if offered jointly with an iit) does not meet that requirement on its own. if you are concurrently enrolled in a full-time degree programme elsewhere, please obtain the noc from the authorised signatory at that institution. if your only current academic enrolment is the iit ropar/masai online programme, you are not eligible for this internship cycle. please clarify your current enrolment status and we will guide you accordingly.",
+        "section": "3",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-4-1",
+        "question": "4.1 how do i know i am selected?",
+        "answer": "\u00a7\nif you can see your yellow vins result panel on samagama.in, you are selected. there is no separate selection step or confirmation email.",
+        "section": "4",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-4-2",
+        "question": "4.2 how do i opt into vins?",
+        "answer": "\u00a7\ntell yaksha in the chat: \"i want to take up the online internship without stipend.\" yaksha will confirm. opting in is the selection \u2014 no separate confirmation email is sent at that stage.",
+        "section": "4",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-4-3",
+        "question": "4.3 when do i get the offer letter?",
+        "answer": "\u00a7\nyour offer letter is issued automatically once you upload your signed institutional noc (and have confirmed your start and end dates on the dashboard, see \u00a74.5) and we validate it \u2014 typically within an hour to one full working day of upload.\nthere is a single offer letter on vicharanashala letterhead; once your noc is validated it is the operative offer for your college / employer records. (the earlier self-declaration / provisional-offer \"fast path\" was retired on 2026-05-27 and is no longer available \u2014 a signed institutional noc is now the only way the offer letter is issued.)\nthe offer letter lives on your dashboard at samagama.in, not in your email. when it is issued, a notification will appear in the announcements section of samagama.in. log in and click download offer letter from the offer letter card on your dashboard. if you do not see it, do a hard refresh and log back in \u2014 or raise #escalate in yaksha chat.",
+        "section": "4",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-4-4",
+        "question": "4.4 will i get a certificate?",
+        "answer": "\u00a7\nyes \u2014 every intern who completes the internship gets a certificate from vicharanashala, iit ropar. the internship is genuinely demanding; candidates who drop out mid-way do not get a certificate. finishing means something, because the bar is high.",
+        "section": "4",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-4-5",
+        "question": "4.5 how do i confirm my internship dates?",
+        "answer": "\u00a7\nonce you have opted into vins in the chat with yaksha (see \u00a74.2), log in to samagama.in. on the dashboard, you will see a yellow card titled \"\ud83d\uddd3\ufe0f confirm your internship dates\". the two date pickers pre-fill with sensible defaults for the current cohort. if those work for you, hit \"save dates\". otherwise edit them to your earliest realistic start \u2014 your end must be on or before 31 december 2026.\na green confirmation appears once saved. you can edit any time from the same card.\norder doesn't matter. you can save your dates before or after uploading your noc \u2014 both paths work.\nthe dates you enter must match the internship period your hod signs off on in your noc. if you need to change the period later, edit the dates on the same card and upload a fresh noc matching the new period.",
+        "section": "4",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-4-6",
+        "question": "4.6 i am a minor/major in ai student, can i join the programme?",
+        "answer": "i don't need a noc as i am from iit ropar \u00a7\nminor/major in ai course from iit ropar is a certification course and there will be a different track of internship equivalent to them. kindly write to us separately for this. for you to be part of this internship programme you should be a registered student in a ug/pg programme with some university. this internship is exclusively meant for the students only and not for working professionals.",
+        "section": "4",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-4-7",
+        "question": "4.7 how do i accept the offer letter?",
+        "answer": "\u00a7\nacceptance happens entirely on your dashboard at samagama.in \u2014 there is no email reply, and nothing to paste or post. the offer letter card guides you through three steps, and your offer is recorded as accepted only once all three are complete. please finish them within 5 days of your offer being issued:\noffer letter \u2014 download your offer letter, sign the *acceptance of\n   offer* block at the bottom of it, and upload the signed pdf on the card.\nterms & conditions (participation agreement) \u2014 read each section and\n   tick the box to confirm you have understood it.\nhonor code \u2014 download the honor code, sign the last page, and upload the\n   signed pdf.\neach pdf upload is capped at 1 mb; to correct a file, just upload a new copy \u2014 the latest replaces the previous one. the card updates as you complete each step and shows your offer as accepted once all three are done. there is no acceptance email to send and no statement to type.\nif you have completed all three steps and the card has not updated after a refresh, log in to samagama.in and type #escalate in the yaksha chat and we will check.",
+        "section": "4",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-4-8",
+        "question": "4.8 can i change my internship dates?",
+        "answer": "\u00a7\nbefore the offer letter is issued: yes \u2014 open the confirm internship dates card on your dashboard and edit the dates at any time. your end date must be on or before 31 december 2026.\nafter the offer letter is issued: no. dates are final and will not be changed. if the confirmed dates do not work for you, please follow our linkedin page for announcements about future cohorts: linkedin.com/company/vicharanashala\nif you updated your noc to reflect new dates before the offer letter was issued, upload the revised noc via the dashboard.",
+        "section": "4",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-4-9",
+        "question": "4.9 my noc is not ready but my start date is approaching. what do i do?",
+        "answer": "\u00a7\nget your signed institutional noc uploaded as soon as you can. your start date cannot be honoured until your official noc is uploaded and validated by us \u2014 the internship formally begins only after the noc is validated. if your noc is not in by your chosen start date, your start simply shifts to whenever it is validated. (the earlier self-declaration / provisional-offer option was retired on 2026-05-27 and is no longer accepted, so a signed institutional noc is the only way forward.)",
+        "section": "4",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-4-10",
+        "question": "4.10 when does my internship actually begin?",
+        "answer": "will i receive a notification on the day? \u00a7\nyour internship begins on the start date you confirmed on the dashboard \u2014 the same date printed on your offer letter \u2014 provided your official institutional noc has been uploaded and validated by us by then. if your validated noc is not yet in on your start date, your start shifts to the day it is validated. there is no separate \"your internship has begun\" email, chat message, or dashboard notification on the day itself; the start date is the start date.\non the morning of your start date, log in to samagama.in. yaksha will guide you through the day-1 steps of the bronze phase. if your dashboard appears unchanged on that morning, do a hard refresh and re-login. if it still looks the same, type #escalate in the chat and we will look at your specific case.\nyou can review or change your confirmed dates via the confirm internship dates card on your dashboard (see \u00a74.5 to set, \u00a74.8 for date-change rules).",
+        "section": "4",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-4-11",
+        "question": "4.11 can i switch from vins (online) to vise (offline) after being selected?",
+        "answer": "\u00a7\nthe two tracks are finalised at the interview stage, and we do not move candidates between them. vise has a fixed on-campus capacity planned around mentor bandwidth, hostel availability, and stipend allocation \u2014 once the shortlist is set, it stays set. vins is not a consolation track. the project, the mentor, and the certificate are the same as vise \u2014 what differs is the mode (online) and the absence of a fellowship. many interns find the online format more effective. your best path forward is to confirm your vins start dates and get your noc uploaded \u2014 you're already in a strong position.",
+        "section": "4",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-4-12",
+        "question": "4.12 can i change my internship dates after the offer letter?",
+        "answer": "\u00a7\nno. once your offer letter has been issued, the dates you confirmed are final. they will not be changed at this stage.\nif the confirmed dates do not work for you, please follow our linkedin page for announcements about future cohorts: linkedin.com/company/vicharanashala",
+        "section": "4",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-5-1",
+        "question": "5.1 what will i work on?",
+        "answer": "\u00a7\na real open-source project from vicharanashala's portfolio \u2014 assigned based on your background and the lab's current needs. areas range across ai/ml, web development, nlp, computer vision, agriculture-tech (annam.ai), education-tech (vibe), and open-source infrastructure. we do not pre-publish the exact problem; you choose to join knowing the lab will assign the project.",
+        "section": "5",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-5-2",
+        "question": "5.2 how many hours per day?",
+        "answer": "\u00a7\nplan for 6 to 10 hours a day, sometimes more during the build phase. this is a full-time internship for the two-month window. most candidates who drop out are juggling something else \u2014 vins expects your full attention.",
+        "section": "5",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-5-3",
+        "question": "5.3 who is my mentor?",
+        "answer": "\u00a7\nyou will work with the lab's research and engineering team. the exact mentor depends on the project. the model is fluid \u2014 you will get help from a senior researcher one day, a peer the next, and someone else for a different question. that is how real open-source work happens.",
+        "section": "5",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-5-4",
+        "question": "5.4 is there a stipend?",
+        "answer": "\u00a7\nno. the internship is unpaid. stellar performers may be recognised with a discretionary stipend at the lab's option, but this is not promised or expected.",
+        "section": "5",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-5-5",
+        "question": "5.5 do i need my own laptop?",
+        "answer": "should i preload any software? \u00a7\nyes \u2014 a personal laptop is required. we prefer that you bring a laptop running linux or macos. if you use windows, please install a terminal that can ssh and run unix-style commands \u2014 for example, windows subsystem for linux (wsl) is a clean choice; a tool such as putty also works. you will be ssh-ing into machines and using the command line as part of the work.\nwe do not maintain a fixed software-preload list \u2014 your mentor will guide you on the specific tools needed once your project is assigned.",
+        "section": "5",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-5-6",
+        "question": "5.6 i am using a different email on github / zoom / the learning platform. is that okay?",
+        "answer": "\u00a7\nno. your registered email is your sole identifier across all programme platforms. progress tracking, mentor assignment, and certificate issuance are all tied to it. mismatches between platforms cannot be retroactively corrected \u2014 ensure you use your registered email everywhere from day one.",
+        "section": "5",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-5-7",
+        "question": "5.7 why has my mentor not been assigned yet, or contacted me on day 1?",
+        "answer": "\u00a7\nmentors are not assigned on day 1 of the internship. you will be assigned a mentor when you move on to the project phase of vins, which comes later in the timeline. before that, you must complete the mandatory coursework of the bronze phase (see \u00a71.3). once coursework is complete and you are placed on a project, your mentor will reach out.\nif you are looking for a discord server, please note: we do not run a discord server. see \u00a76.1 for the official communication channels.",
+        "section": "5",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-6-1",
+        "question": "6.1 what are the official communication channels?",
+        "answer": "\u00a7\nofficial channels only. the announcements section on samagama.in is how we notify you \u2014 all programme notifications are posted there (we no longer send notifications by email). log in and check it regularly during working hours; sessions are announced at least 1 hour before they begin.\nto get help with a question or problem, follow this order:\nyaksha chat on samagama.in. this is the first place to bring any\n   question or problem \u2014 start here and let yaksha help.\ndiscussion forum. if yaksha cannot resolve your matter, take it to\n   the discussion forum. the link was sent to you in your sign-up    (registration) email when you first created your account on    samagama.in, and is also posted in the announcements section. this is    where you troubleshoot and discuss with your peers and the team.\nescalate to a human. only if the discussion forum does not resolve\n   your issue \u2014 return to yaksha chat and use #escalate to reach    sudarshan iyengar and the team.\nemail to internship@vicharanashala.ai \u2014 an absolute last resort,\n   only after all of the above have not resolved your question.\nwhatsapp support is cancelled. there is no whatsapp troubleshooting group. not being on whatsapp does not put you at any disadvantage \u2014 all information goes through the channels above.\nunofficial groups are strictly prohibited. creating, joining, or operating any whatsapp group, telegram channel, discord server, or any other peer-coordinated space involving interns or a subset of interns \u2014 or contacting another intern through their personal phone number \u2014 is against the code of conduct. any complaint or report of this will lead to the immediate termination of your internship.\nyou may connect with fellow interns over linkedin and email.",
+        "section": "6",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-7-1",
+        "question": "7.1 my interview is not marked as complete on the dashboard \u2014 what do i do?",
+        "answer": "\u00a7\na data-sync issue sometimes occurs where the chat session closes but the interview record doesn't update to \"completed.\" the team will check your record and manually mark it as complete if needed. you will be unblocked within 1\u20132 hours. apologies for the inconvenience. if you dont hear from us and if your interview continues to be marked incomplete please write to us on internship@vicharanashala.ai",
+        "section": "7",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-8-1",
+        "question": "8.1 does vicharanashala send a grade report or evaluation to my university for internship credit?",
+        "answer": "\u00a7\nvicharanashala does not send formal evaluation or grade reports to universities \u2014 that process is between you and your college. the certificate issued upon completion is the document you can submit to your college or placement office for credit. whether your college accepts it and how they translate it into a grade is their decision. if your college specifically requires a structured evaluation form or a report on your performance, raise that with them directly \u2014 we can provide the certificate and, if earned, a letter of recommendation, but we don't have a process for sending grade reports to universities.",
+        "section": "8",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-8-2",
+        "question": "8.2 does the vicharanashala internship certificate specify whether it was completed online or offline?",
+        "answer": "\u00a7\nthe certificate you receive on completing the internship is the same for both tracks. it is issued by vicharanashala, iit ropar, and does not specify whether you completed it online or on campus. the certificate records only that you completed the internship; the mode is not called out separately on the document.",
+        "section": "8",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-8-3",
+        "question": "8.3 will the completion certificate be a physical hardcopy or an e-certificate?",
+        "answer": "\u00a7\nthe completion certificate is issued as an e-certificate \u2014 you download it from your dashboard on samagama.in after completing both bronze and silver. we do not print and mail physical copies. the certificate is digitally signed and authentic, so it cannot be duplicated. it can also be verified from our database using the number on the certificate.",
+        "section": "8",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-8-4",
+        "question": "8.4 is there a whatsapp group for candidates during the internship?",
+        "answer": "\u00a7\nno. see \u00a76.1 for the official communication channels.",
+        "section": "8",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-9-1",
+        "question": "9.1 what is rosetta?",
+        "answer": "\u00a7\nrosetta is your internship journal \u2014 a 65-day document, one entry per day, every day, for the full duration of summership 2026. you write in it daily, keep it privately, and submit it at the end of the internship as one of your completion requirements.\nthe name comes from the rosetta stone \u2014 discovered in 1799, it carried the same text in three scripts and became the key to decoding an ancient language that had been silent for centuries. not because it was grand, but because it was honest and consistent. that is what this journal is meant to be for you. sixty-five days of honest writing will become the key to understanding your own experience \u2014 what you learned, where you struggled, what shifted in you.",
+        "section": "9",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-9-2",
+        "question": "9.2 why does this exist?",
+        "answer": "is it just busywork? \u00a7\nno. it exists for two reasons.\nfor you: most people go through an intense experience and carry it without processing it. they finish and cannot articulate what they actually learned, what changed in them, or what they would do differently. the journal builds that articulation, one day at a time. students who reflect regularly during a programme consistently get more out of it than those who do not \u2014 not because they work harder, but because they understand what they are doing and why.\nfor us: when you submit rosetta at the end, it gives us qualitative insight into your experience that no survey or evaluation can capture. we use it to understand what worked, what did not, and how to make the programme better for the next cohort. your honest voice matters to that process.",
+        "section": "9",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-9-3",
+        "question": "9.3 what is a \"thinking routine\"?",
+        "answer": "\u00a7\neach day in rosetta has a thinking routine \u2014 a short framework that gives your reflection a specific shape. instead of staring at a blank page and writing \"today was good,\" the routine gives you a specific lens. examples:\n3-2-1 \u2014 3 things you engaged with, 2 questions on your mind, 1 surprise.muddy / clear \u2014 what is sharp, and what is still foggy.what? so what? now what? \u2014 separate facts from meaning from action.\nthe routines rotate across the 65 days so the journal does not feel repetitive or mechanical. some will feel easy. some will make you stop and actually think. that is the point.\nyou do not need to research the routine or prepare for it. just read the description at the top of each day's entry and write.",
+        "section": "9",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-9-4",
+        "question": "9.4 how do i get my rosetta journal?",
+        "answer": "\u00a7\nthe rosetta template is here: rosetta journal \u2014 summership 2026\nopen the link, go to file \u2192 make a copy, save it to your own google drive, and rename it rosetta \u2014 [your name] \u2014 summership 2026. that copy is yours for the full duration of your internship.\ndo not write in the shared template. always work in your own copy.",
+        "section": "9",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-9-5",
+        "question": "9.5 how do i use it day to day?",
+        "answer": "\u00a7\nsimple:\nopen your rosetta google doc.scroll to the entry for today's day number.fill in the date at the top of the entry.read the thinking routine name and its one-line description.answer the three prompts in the writing boxes below.close it and get on with your day.\nthat is it. it should take between 10 and 20 minutes. it is not an essay. it is not a report. it is a journal.",
+        "section": "9",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-9-6",
+        "question": "9.6 how long should each entry be?",
+        "answer": "\u00a7\nthere is no minimum or maximum word count. a good entry is one that is honest and specific. three to five sentences per prompt is usually enough. if you find yourself writing more because something genuinely needs unpacking, write more. if a day was quiet and you genuinely only have two sentences, that is fine too.\nwhat is not acceptable: one-word answers, copy-pasted text, vague non-answers like \"today was productive,\" or anything that reads like it was generated by an ai.",
+        "section": "9",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-9-7",
+        "question": "9.7 what is the one rule?",
+        "answer": "\u00a7\nwrite what is true.\nnot what sounds impressive. not what you think we want to read. not a polished summary of the day. if you hated today, write that. if you are confused and frustrated, write that. if something clicked and you are genuinely excited, write that.\nwe will know immediately if an entry reads like an llm wrote it. do not do that. the journal only counts as a completion requirement if it is genuinely yours \u2014 in your voice, from your actual experience.",
+        "section": "9",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-9-8",
+        "question": "9.8 can i use chatgpt or any ai tool to write my entries?",
+        "answer": "\u00a7\nno. this is the one firm rule of rosetta.\nthe journal is a record of your thinking, not a demonstration of what an ai can produce on your behalf. entries that read as ai-generated will not be counted toward your completion requirement. if your entire journal reads this way, the journal will not be accepted.\nuse ai tools for your technical work if that is permitted in the programme. do not use them here.",
+        "section": "9",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-9-9",
+        "question": "9.9 what if i miss a day?",
+        "answer": "\u00a7\nfill it in as soon as you can. write the actual date you are filling it in, not the date of the missed entry. be honest in the entry about the fact that you are writing it late and why.\ndo not leave entries blank. a late honest entry is always better than no entry.\nif you find yourself consistently missing entries, that is worth paying attention to. it usually means something else is going wrong. use yaksha in chat, or reach out to your scholar.",
+        "section": "9",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-9-10",
+        "question": "9.10 will anyone read my journal during the internship?",
+        "answer": "\u00a7\nno. we will not access your journal during the 65 days. you write it, you keep it, it is yours.\nthe only time we read it is after you submit it at the end of the internship. this is intentional \u2014 we want you to write freely, without feeling observed. the journal is only useful if it is honest, and it is only honest if you are not performing for an audience.",
+        "section": "9",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-9-11",
+        "question": "9.11 can the prompts change mid-internship?",
+        "answer": "\u00a7\noccasionally we may update a prompt for a specific day based on what is happening in the cohort \u2014 a major milestone, a collective challenge, or something the team wants to address directly. when this happens, we will announce it in the announcements section on samagama.in before that day begins.\ncheck the announcements section before filling any entry where a change has been announced. if no announcement has been made, use the prompt as written in your document.",
+        "section": "9",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-9-12",
+        "question": "9.12 how do i submit rosetta at the end?",
+        "answer": "\u00a7\non or before day 65, share your rosetta google doc with the programme coordinator's email address (shared during wrap-up week). set the sharing permission to viewer.\nmake sure:\nyour name is in the document title \u2014 rosetta \u2014 [your name] \u2014 summership 2026.all 65 entries have been filled in.your cover page has your name, product, and team filled in.\nrosetta submission is one of the required criteria for receiving your internship certificate. an incomplete or ai-generated journal will not be accepted.",
+        "section": "9",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-9-13",
+        "question": "9.13 i have a question about rosetta that is not answered here. what do i do?",
+        "answer": "\u00a7\nask yaksha first. if yaksha cannot answer it, escalate to your programme coordinator. do not sit on a question \u2014 the journal works best when you start it right.",
+        "section": "9",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-9-14",
+        "question": "9.14 my college requires a written confirmation that the internship is self-paced and will not clash with college classes \u2014 what document can i share with them?",
+        "answer": "\u00a7\nthis is not a self paced internship, but a very rigorous one which is time demanding. it is not permitted for one to be part of any other activity during this period.",
+        "section": "9",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-10-1",
+        "question": "10.1 i've already completed a course (vinternship, pinternship, mern, or ai) with you in an earlier cohort \u2014 am i exempt from repeating it?",
+        "answer": "\u00a7\nyes. if you completed the vinternship, pinternship, mern, or ai course with us in an earlier cohort, you don't have to repeat it. submit the exemption form and we'll exempt you from that course.\nwhat counts as \"completed\"? a course is treated as complete when your vibe progress is above 95%. we've set the bar just below 100% so you're not chasing the last percentage point. we verify against your vibe record before confirming.\nmy progress is below 95% \u2014 can i still be exempted? no. below 95% you'll need to finish the remaining portion on vibe. once you cross 95%, you're covered.\ni completed it somewhere else, not on vibe with vled \u2014 does that count? no. this exemption is only for courses you completed with us. if you're a first-timer confident in your fundamentals, the viva route is a separate option \u2014 check the coursework email for details.\nhow will i know my exemption is approved? we verify submissions against vibe and confirm on your dashboard. no action is needed from you after submitting.\nexemption form: https://forms.gle/rwt1v22yvepyzxd79\n> note: even if you're exempted from a course, live sessions and stand-ups remain mandatory for everyone, regardless of exemption status. no exceptions.",
+        "section": "10",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-10-2",
+        "question": "10.2 how do i register for the ai fundamentals course on vibe?",
+        "answer": "\u00a7\nfollow these steps:\nclick the ai fundamentals registration link posted in the announcements section on samagama.in at phase 1 launch.you'll be redirected to the vibe sign-in page. if you don't have a vibe account yet, create one using the same gmail you used to register on samagama.log in with your credentials.after logging in, open the course registration link again in your browser \u2014 the second click after login is what enrols you.complete the brief registration form and submit.the course will appear instantly on your vibe dashboard, ready to watch.",
+        "section": "10",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-10-3",
+        "question": "10.3 i registered on vibe with a different email than my samagama email \u2014 is that ok?",
+        "answer": "\u00a7\nplease use the same email on both platforms so we can match your phase 1 progress to your internship record.\nthe one exception: vibe requires a gmail address for signup. if the email you used on samagama is not gmail (e.g. a college email like @xyz.ac.in, @ds.study.iitm.ac.in), you may use any gmail of yours to register on vibe. in that case, tell yaksha in your samagama chat using the tag:\n`` #vibe-email your-gmail@gmail.com ``\nso we can link the records.",
+        "section": "10",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-10-4",
+        "question": "10.4 are live sessions mandatory if i'm on the viva route?",
+        "answer": "\u00a7\nyes \u2014 live sessions are mandatory for every intern, regardless of path. whether you're on the coursework track, mern-exempt (returning intern), or have cleared the viva and moved to phase 2, you're expected to attend every live session. the exchange of knowledge across our cohort \u2014 diverse streams, varying levels of experience \u2014 is something self-paced study cannot replicate.",
+        "section": "10",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-10-5",
+        "question": "10.5 when and how do i get the zoom link for the kickoff meeting?",
+        "answer": "\u00a7\nthe kickoff orientation is held for the main summer cohort only \u2014 i.e., candidates starting at the opening of the may\u2013july window. the zoom link is delivered through two channels:\nemail to your registered samagama.in address.your yaksha chat portal \u2014 log in to samagama.in, open the\n  chat, and the link is shown there.\nif your start date is later (mid-summer or beyond), there is no separate kickoff event for you. see \u00a72.1 for the trade-offs that come with a later start.\nif you cannot register with the zoom link or have not received it, log in to samagama.in and type #escalate in the chat with yaksha \u2014 we will look at your specific case.",
+        "section": "10",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-10-6",
+        "question": "10.6 how do i get the link for the daily zoom standups?",
+        "answer": "are they mandatory? \u00a7\ndaily zoom standup links are posted in the announcements section on your samagama.in dashboard \u2014 look for the announcement bell at the top of the page. you are expected to check it daily before the session. session links are posted at least 1 hour before they begin.\nwe do not send separate emails for daily standups. the announcement on your dashboard is the only delivery channel for the daily link.\nattending the daily standups is mandatory for all interns. this is a full-time summer internship programme, and the daily standup is the primary touchpoint where progress, blockers, and the day's plan are communicated. missing standups is treated as missing work. attendance and participation are tracked against strict thresholds \u2014 see \u00a710.10.\nabout the kickoff orientation. the kickoff orientation was held for the recommended 15 may cohort (see \u00a710.5). session recordings are not shared with interns who join late \u2014 see \u00a72.6.\nif you joined late, you are expected to complete the orientation through a special proctored catch-up path on vibe. the catch-up is entirely proctored and includes quizzes that check whether you have understood the content of the orientation session. completing this catch-up is mandatory for late starters before participating in the regular standups.",
+        "section": "10",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-10-7",
+        "question": "10.7 how do i provide my zoom id, and why does it matter?",
+        "answer": "\u00a7\non your dashboard, just before \"start the internship,\" you'll see a step called \"provide your zoom id.\" enter the exact email address linked to your zoom account \u2014 the one you use (or will use) to join the daily live sessions \u2014 and save it.\nthis matters because we match your live-session attendance and participation using this email. if the zoom id you provide doesn't match the email you actually join zoom with, your attendance won't be credited to you. so enter it carefully and be sure it is genuinely your zoom account's email.",
+        "section": "10",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-10-8",
+        "question": "10.8 i saved the wrong zoom id \u2014 can i change it?",
+        "answer": "\u00a7\nonce saved, your zoom id is final and cannot be changed by you \u2014 please double-check before you submit. if you are certain you entered the wrong email, log in and tell us in the chat (type #escalate) with your correct zoom email, and our team will review and correct it for you.",
+        "section": "10",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-10-9",
+        "question": "10.9 can we register and start the vibe courses before our internship date formally starts?",
+        "answer": "\u00a7\nyou will receive the vibe course link only after your internship starts. you can register and start the vibe courses related to the internship only after your internship formally starts.",
+        "section": "10",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-10-10",
+        "question": "10.10 what are the attendance and participation rules?",
+        "answer": "\u00a7\nattendance and participation are tracked strictly, and all of the following are measured continuously over a rolling window of the last 5 working days:\nlive-session attendance \u2014 at least 85%. you must be present for at least 85% of the total zoom meeting time.live participation \u2014 at least 85%. you must respond to the in-session polls and quizzes at least 85% of the times they are run.quizzes \u2014 attempted, and passed. every quiz must be attempted, and your pass percentage must be at least 50%.\nbecause this is a rolling 5-working-day measure, it reflects your recent engagement, not a one-time average. if any one of these three falls below its threshold, you will be excused from the current batch and moved to the next batch. this is not a penalty \u2014 it simply means you rejoin in a later batch where you can give the programme the full attention it needs.",
+        "section": "10",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-10-11",
+        "question": "10.11 what are spurti points (sp)?",
+        "answer": "do they affect my internship? \u00a7\nspurti points are a platform feature that tracks your engagement with the programme. they are currently in an early beta phase \u2014 not used for any decisions about your standing. see section 11 for the full sp faq.",
+        "section": "10",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-10-12",
+        "question": "10.12 what are the live-session (zoom) participation and conduct rules?",
+        "answer": "\u00a7\ntreat every live session as a professional classroom. the following rules apply, and repeated non-compliance may result in removal from a session.\nvideo & visibility\nkeep your video on at all times unless explicitly permitted otherwise \u2014 participants with video off will be removed.your face must be clearly visible \u2014 well-lit, centred in frame, and not rotated or partially cut off. a forehead-only view, poor lighting, or a sideways angle are not acceptable.do not join from a mobile phone. use a laptop or desktop.\naudio & environment\ntest your microphone and video using the platform's audio-test feature before the session begins \u2014 especially if you plan to speak.be in a reasonably quiet, well-lit space so you can be seen clearly and participate when called upon.\nconduct & attire\ndress code: business casuals or neat indian casuals. clothing inappropriate for a professional or classroom setting is not allowed.no multitasking. talking on the phone or with people nearby, and any form of distraction or disengagement, may result in removal.\ndisplay name & profile picture\ndisplay your full name \u2014 first and last. nicknames or partial names are not acceptable.a professional, clearly identifiable profile picture is strongly recommended. this rule is enforced starting the next session (you have until then to update your display name and picture).use your professional email account to join wherever applicable.\nbreaks & reconnection\nfor a short break (e.g. a restroom break), indicate \"brb\" (be right back) and return promptly. prolonged absence may result in a permanent ban.breaks are provided periodically \u2014 manage personal needs during them and avoid leaving during instructional segments.if your internet drops and you are moved to the waiting room, you will not be re-admitted. ensure you have a stable connection \u2014 and ideally a backup \u2014 before joining.\nwaiting room\ndo not call or message the core team for re-admission from the waiting room \u2014 doing so will result in an sp deduction.\nspeaking effectively\nkeep responses concise \u2014 aim for two to three sentences. rehearse before unmuting, and always test your mic and video beforehand if you plan to speak.\ngrounds for removal or a permanent ban: video off, joining from mobile, poor visibility, unprofessional attire, disengagement, extended unexplained absence, non-compliance with display-name/picture rules, or repeated violations of session guidelines.",
+        "section": "10",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-10-13",
+        "question": "10.13 i got \"failed to submit poll. error: 100035000\" during a session \u2014 what does it mean, and will i lose poll credit?",
+        "answer": "\u00a7\nthis error appears when the poll closed before your response was submitted \u2014 either the timer ran out or there was a brief lag between your client and the host.\nwhat to do during the session:\ndo not panic or leave the meeting.if the poll window is still visible on your screen, wait a few seconds and try submitting again.if the error persists and the poll has already closed, note the time and session date \u2014 you will need this when you report it.\nto reduce the chance of this happening:\nsubmit your response as soon as the poll appears \u2014 do not wait until the last moment.stay attentive throughout the session so you do not miss a poll opening.keep a backup internet connection ready (e.g., mobile hotspot) in case your primary connection drops.keep your zoom app updated to the latest version before each session.use the zoom desktop or mobile app, not the browser \u2014 browser-based zoom is significantly less reliable for polls.",
+        "section": "10",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-11-1",
+        "question": "11.1 what are spurti points?",
+        "answer": "\u00a7\nspurti points, or sp, are a points layer on the platform that reflects your overall engagement with the programme.\nthink of sp as an indicator of your engagement \u2014 nothing more. it is not a score that defines you as a student or determines your future in the programme.",
+        "section": "11",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-11-2",
+        "question": "11.2 is sp a finished system?",
+        "answer": "\u00a7\nno. spurti points are still being actively built and refined.\nsp is best understood as a work in progress rather than a finalised grading or evaluation system. the rules and calculations may evolve as the programme develops.",
+        "section": "11",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-11-3",
+        "question": "11.3 how much importance should i give to my sp number?",
+        "answer": "\u00a7\nplease do not read too much into the number.\nsp is an early beta feature. it is meant to give you a broad sense of your engagement, not to measure your performance or determine outcomes.",
+        "section": "11",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-11-4",
+        "question": "11.4 can i be terminated or excused because of low sp?",
+        "answer": "\u00a7\nno.\nthe programme team will not terminate, excuse, or take any decision about any intern on the basis of spurti points alone. sp is not used as a basis for such decisions.",
+        "section": "11",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-11-5",
+        "question": "11.5 what if my sp shows as zero or even negative?",
+        "answer": "\u00a7\nthere is genuinely no cause for concern.\na zero or negative sp balance does not mean you are in trouble with the programme. because sp is in an early beta phase, the number may not always reflect your actual effort or attendance accurately.",
+        "section": "11",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-11-6",
+        "question": "11.6 does a higher sp bring any benefits?",
+        "answer": "\u00a7\nyes, in a positive way.\ninterns who build up higher spurti points may, from time to time, become eligible for small perks or recognition from the programme team.\nthink of a higher sp as a pleasant upside to aim for. sp is not used to punish you for a low number or to decide your standing \u2014 the one exception is that a mentor may deduct sp for clearly non-compliant behaviour (for example, disrupting a live session or ignoring session conduct rules). that is a deliberate response to conduct, not the same as the beta number simply being low.",
+        "section": "11",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-11-7",
+        "question": "11.7 if sp does not determine outcomes, what does?",
+        "answer": "\u00a7\nyour attendance and live participation are what the programme watches closely and tracks strictly.\na low sp number is not a cue to ease off. the programme has clear participation requirements that are monitored independently of sp (see \u00a710.10 for the exact thresholds).",
+        "section": "11",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-11-8",
+        "question": "11.8 what are the participation requirements tracked strictly?",
+        "answer": "\u00a7\nlooking at your most recent five working days on a rolling basis, every intern is expected to meet all three of the following:\nstay present for at least 85% of the total live zoom session time.respond to at least 85% of the polls and quizzes run during the sessions.attempt every quiz and clear each with a score of at least 50%.\nall three requirements apply simultaneously. falling short on even one of them counts.",
+        "section": "11",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-11-9",
+        "question": "11.9 what does \"rolling basis\" mean?",
+        "answer": "\u00a7\nthe programme does not look at a single average across the entire duration.\ninstead, it looks at your most recent five working days at any given point in time. as each new working day passes, the oldest day drops out and the newest day is added.\nthis means your recent, consistent engagement is what counts \u2014 not a strong performance in one week followed by long absences. the window keeps moving forward.",
+        "section": "11",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-11-10",
+        "question": "11.10 what happens if i fall below the required participation level?",
+        "answer": "\u00a7\nif any one of the three participation requirements slips below the mark across your most recent five working days, you will be moved from the current batch into a later batch.\nthis is not a termination or an excusal from the programme. it is a practical step so you can rejoin when you are able to give the programme your full attention.\nto rejoin, you must upload revised documents reflecting your new internship dates:\nupdate your internship dates on the dashboard to match your new batch window.upload a fresh noc from your hod covering the revised period \u2014 the dates on the noc must match the dates on your dashboard exactly.\nyour previous noc and confirmed dates are tied to the batch you were excused from and cannot be carried forward. a new offer letter will be issued once your revised documents are verified.",
+        "section": "11",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-11-11",
+        "question": "11.11 how are spurti points calculated?",
+        "answer": "\u00a7\nevery intern starts with a base of 100 sp credited on their official internship start date.\nsp is then earned through two live-session activities \u2014 attendance and poll participation \u2014 scored independently for every mandatory morning session:\na. attendance\ntime present (% of session window)sp earned90% or more+10 sp\n75% \u2013 89%+5 sp\n50% \u2013 74%+3 sp\nbelow 50%0 sp\nb. poll participation\npolls answered (% of polls launched)sp earned90% or more+10 sp\n75% \u2013 89%+5 sp\n50% \u2013 74%+3 sp\nbelow 50%0 sp\na few things to note:\nboth a and b are scored per session and summed across all mandatory sessions attended since your start date.there is no penalty for absence \u2014 missing a session earns 0 for that day, not a deduction.only mandatory morning standup / orientation sessions count. breakouts, weekend specials, and evening sessions do not contribute to a or b.sp is updated daily. you can see your current balance and a full transaction history on the portal at samagama.in.\nimportant: sp is a reward and recognition feature \u2014 it is not used by the programme team to judge your engagement, and it plays no role in excusal decisions. excusal is determined from raw zoom attendance logs, independently of sp. a low or zero sp number has no bearing on your standing in the programme.",
+        "section": "11",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-12-1",
+        "question": "12.1 i'm unable to type in the chat after clicking 'interact with yaksha' \u2014 what should i do?",
+        "answer": "\u00a7\nthe chat input is only active after you have clicked the \"interact with yaksha\" button. if you are still unable to type, scroll up to the top of the page \u2014 the button may be above the visible area. click it once, and the chat field will become active.",
+        "section": "12",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-1",
+        "question": "13.1 how do i log in to vibe?",
+        "answer": "\u00a7\nlink for the website: https://vibe.vicharanashala.ai/authsign up as a student with the registered mail id into the vibe platform.to log in to the vibe platform, follow the steps below carefully:\n```\nlog in to the vibe platform as a student from registered email idcheck the \"notifications\" tab in the top right side of the dashboard.accept the course invite sent for your respective mern course.\n```\n\u26a0\ufe0f logging in with a different email id may result in access issues or missing course visibility.",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-2",
+        "question": "13.2 invite accepted but shows \"no course enrolled\"?",
+        "answer": "\u00a7\nif you see \"no course enrolled\":\nmake sure you are logged in with the correct registered email id.check if your college email has multiple aliases and try the correct one.log out and log in again once.use personal wifi instead of college wifi as there might be some network restrictions of access.if the issue continues, please follow these steps:\nstep 1: allow third-party cookies\nenable cookies in chrome: open chrome://settings/cookies. turn off \"block third-party cookies\" and turn on \"allow all cookies.\"add site exception: scroll to \"sites that can always use cookies\" and click \"add.\" paste .vicharanashala.ai and ensure \"including third-party cookies\"* is enabled.restart browser.\nstep 2: fix dns (most important)\nchange your laptop dns to google dns.go to: control panel \u2192 network \u2192 active network \u2192 properties \u2192 ipv4.shortcut: win + r \u2192 ncpa.cpl \u2192 right-click properties.set preferred dns to 8.8.8.8 and alternate dns to 8.8.4.4.save.\nstep 3: flush old dns cache (it's safe)\nopen command prompt as admin.run the following commands:ipconfig /flushdnsipconfig /releaseipconfig /renewrestart wifi.",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-3",
+        "question": "13.3 why are videos stuck or repeating?",
+        "answer": "\u00a7\nthis may happen due to vibe's monitored learning system. common reasons include:\nvideos must be watched fully and in sequence (no skipping).camera and microphone permissions must be enabled.poor lighting or high background noise can affect playback.switching tabs or staying idle may restart the video.\n\u2705 for smooth playback, stay on the vibe tab, keep your camera on, and watch videos in a quiet, well-lit environment.",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-4",
+        "question": "13.4 can i use a mobile or tablet?",
+        "answer": "\u00a7\nno, only desktop/laptop is supported.",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-5",
+        "question": "13.5 i'm experiencing video issues (stuck, looping, skipping) on vibe. how do i troubleshoot?",
+        "answer": "\u00a7\ntry these troubleshooting steps in order:\nrefresh the page and check multiple timesinspect browser console: right-click \u2192 inspect \u2192 go to network or console tab \u2192 try watching the video and check for any visible errorslog out and log in againuse a different browserclear browsing data and cache, then try to re-login\nif the issue persists after trying all steps, record the issue and contact yaksha for any queries by mentioning #escalate-vibe.",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-6",
+        "question": "13.6 i have completed all videos and quizzes in the vibe course, but my progress is still showing less than 100%. what should i do?",
+        "answer": "\u00a7\nplease do not worry. this might be a skip made in the quiz/video item due to penalty score as the quiz/video item might not have been successfully completed/marked. please verify that you've completed all the course items (1006/1006). if not, please retry the missed contents again.\nin the meantime, you may try the following steps once:\nrefresh your browserlog out, clear your browser cache, and log in again",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-7",
+        "question": "13.7 i feel the vibe content or platform is not good or i am unhappy with the way progress is evaluated. can i request an exception or bypass the system?",
+        "answer": "\u00a7\nvibe is built and continuously improved by interns and students themselves. it is a free and open-source learning platform, and our goal is to keep it that way by encouraging the community to actively contribute, improve, and strengthen it rather than bypass it.\nif a learner strongly feels that the regular vibe flow does not fairly reflect their understanding, there is a formal alternative evaluation path. however, this path is intentionally rigorous to ensure fairness for everyone.\nin such cases, you will be asked to:\nwatch the specified youtube video content completely (links will be provided).appear for a three-hour proctored examination based only on that content.write the exam under strict supervision with:two cameras (front and side view), andone online human proctor monitoring you live.\nthis examination becomes the sole basis for evaluation in place of the regular internship track.\nthe scoring rules are strict:\nscore below 60%: you are considered not qualified and must join the next cohort and continue only through the normal vibe mode.score between 60% and 80%: you get one more chance in the next scheduled exam.score above 80%: you are considered to have passed.\nthis special exam is conducted once every fortnight, so choosing this route may significantly delay your progress compared to continuing normally on vibe.\nbecause this path is far more demanding and time-consuming than simply completing the regular videos, quizzes, and activities, most students find that continuing with the standard vibe workflow is the faster and better option.",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-8",
+        "question": "13.8 is the vibe consent form compulsory?",
+        "answer": "what if i don't want to grant camera access? \u00a7\nyes \u2014 the consent form is compulsory.\nwe would like to clearly inform you that providing consent is a mandatory requirement for any candidate enrolling in and continuing a course on the vibe learning platform.\nthe platform is designed with proctoring enabled throughout the learning process, which requires access to your webcam and microphone. this is essential to ensure:\nfairness across all participantsacademic integrityactive and genuine participation\nif you choose not to grant camera and microphone access, you will not be able to proceed with the course, as proctoring is an integral part of the learning and evaluation workflow.\nprivacy & monitoring clarification\nas outlined in the consent form:\nvibe does not continuously record videos.proctoring operates via real-time monitoring mechanisms during learning and assessments.all data is handled strictly in accordance with the stated consent terms and applicable data-protection guidelines.\nin short, consent is not optional \u2014 it is a core requirement for participation on the platform.",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-9",
+        "question": "13.9 what are penalty scores on the vibe platform, and how do they affect our performance or hp?",
+        "answer": "\u00a7\npenalty scores are generated when anomalies are detected during your activity on the vibe platform (for example, irregular behavior while watching video lessons or attempting quizzes).\nif the penalty score becomes high, you may be required to:\nrewatch the video lesson, andretake the associated quiz.\nat present, these penalty scores do not impact your hp (health points) or overall performance evaluation, as they are not being considered for scoring. their primary purpose is to ensure proper engagement with the learning content.",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-10",
+        "question": "13.10 when should i use the flag option on vibe, and when should i contact support?",
+        "answer": "\u00a7\nuse the flag feature on vibe only for course content-related issues, such as problems with video content or quiz questions.\nfor technical issues, platform errors, login problems, or logistics-related queries, do not use the flag option. instead, contact yaksha so the team can assist you faster.\nusing the correct method helps resolve issues quickly and keeps the learning process smooth for everyone.",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-11",
+        "question": "13.11 what is linear progression on vibe?",
+        "answer": "\u00a7\nlinear progression is enabled for every course on vibe. this means each learner must watch the videos and attempt the quizzes in the exact order they appear on the left panel of the course page.\nin practice:\nyou cannot click on a video or quiz that lies far ahead of your current position.you must complete each item before the next one unlocks.skipping videos or quizzes is not allowed by design.\nprogress is sequential \u2014 finish the item in front of you, and the next one opens up automatically.",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-12",
+        "question": "13.12 can i use the left navigation panel to jump ahead to a later video or quiz?",
+        "answer": "\u00a7\nno. although the left navigation panel displays the full list of items in your course, it is meant only as a progress map \u2014 not as a jump-to-anywhere menu.\ninstead of clicking through the left panel:\nclick next quiz or next lesson as it appears on the right panel.let the platform unlock items for you in sequence as you complete each one.\ntrying to skip ahead through the left panel will simply trigger the access restricted alert (see 13.13).",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-13",
+        "question": "13.13 i am seeing a red \"access restricted\" banner. is this a bug?",
+        "answer": "\u00a7\nno, this is not a bug. the red access restricted banner is an intentional alert from the platform.\nthe banner looks like this: a red toast notification with an exclamation icon, the title \"access restricted\", and the message \"returning to previous valid content.\" below it.\nit appears when you try to open an item (video or quiz) before completing all the items that come before it. if you are on the nth item but haven't completed every video and quiz from item 1 through item n\u22121, the platform will show this alert.\nwhen the banner appears, vibe automatically returns you to the previous valid content \u2014 that is, the last item you had legitimately reached in the sequence. you will not lose any progress; you'll simply be sent back to where you actually are in the course.\nit is the system gently telling you: \"please check \u2014 there is something earlier in the course that you haven't finished yet.\"",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-14",
+        "question": "13.14 how do i resolve the \"access restricted\" error?",
+        "answer": "\u00a7\nfollow these steps in order:\ngo back to the left panel and scroll through your course items from the beginning.look for any item without a completion tick \u2014 that is your missed video or quiz.complete that item (watch the full video, or attempt and submit the quiz).refresh the page once you've completed all earlier items.if the access restricted banner still appears after refreshing and you are sure all earlier items are completed, report the issue to yaksha by mentioning #escalate-vibe.\nin the large majority of cases, simply finding and completing the missed item clears the alert.",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-15",
+        "question": "13.15 why does vibe sometimes make me re-watch a clip after a quiz?",
+        "answer": "\u00a7\nif your answer to the check-in quiz didn't go through correctly, vibe will take you back to the same clip and let you try again. this is called a re-watch, and it is part of the design \u2014 not a penalty.\na few things to keep in mind:\nre-watches are not recorded against you. they do not affect your hp or evaluation.the clips are short, so a re-watch usually costs less time than guessing through multiple retries.think of the re-watch as the platform helping the idea actually stick before you move on, rather than scolding you for getting it wrong.",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-16",
+        "question": "13.16 what kinds of quiz questions will i see on vibe?",
+        "answer": "\u00a7\nvibe quizzes come in four formats:\nformatwhat it looks likewhat to dopick one (mcq)one right answer out of four or so optionsread all the options before clicking\npick one or more (msq)\"select all that apply\" \u2014 could be one correct option or severalread each option carefully; small mistakes happen here most\ntype a number (nat)a text box asking for a numeric valuetype just the number \u2014 no units or extra symbols, unless the question explicitly asks\ntrue or falsea statement with only two options \u2014 true or falseread the statement carefully; a single word like \"always,\" \"never,\" or \"only\" can flip the correct answer\na small tip: watch the clip first, then answer. trying to read the question while the clip is still playing splits your attention.",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-17",
+        "question": "13.17 are the same proctoring rules applied to every course on vibe?",
+        "answer": "\u00a7\nno \u2014 and this is one of the most important things to understand before reading the rest of this section.\nvibe's proctoring system is modular. each individual check \u2014 face visibility, single-face-in-frame, lighting, background voices, gaze on screen, camera/microphone access \u2014 can be independently switched on or off by the instructor for a given course or cohort.\nthis means:\nthe instructor decides which proctoring elements are active for their course.some courses may run with all checks active (typical for internships, faculty fdps, and credentialed programmes).other courses may run with only a subset active \u2014 for example, face visibility on but background-voice detection off \u2014 depending on the learning context.certain pilot or open courses may have most proctoring relaxed, especially where the focus is exploration rather than verified evaluation.\nthe faqs that follow (12.18 through 12.23) describe the full set of proctoring behaviours the platform is capable of. they are written as if everything is switched on. **whether a specific check applies to your course depends entirely on what your instructor has enabled for that course.**\n\u26a0\ufe0f please do not assume rules carry across courses. a relaxation given in one course (for example, allowing two faces in frame for a paired-learning module) does not transfer to another course on the same platform. always check the course-specific guidelines shared by your instructor or programme team before each course you join.\nwhen in doubt, ask your instructor or programme coordinator which proctoring elements are active for your current course.",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-18",
+        "question": "13.18 what does the \"quiet helper\" on vibe actually do?",
+        "answer": "\u00a7\nwhile a lesson plays, a small helper runs gently on your device using your camera and microphone. it checks, in real time, that the basic conditions for learning are present.\nspecifically, it looks at five things:\na face is visible \u2014 to confirm you are really there.only one face is in frame \u2014 to confirm the learning is yours.there is enough light on your face \u2014 a silhouette is hard to recognise.the room isn't full of voices \u2014 no talking, tv, or background podcasts.you are looking at the screen \u2014 brief glances away are fine; long stretches feel like drifting off.\nthe helper is not a judge. brief, normal movements (a stretch, a sneeze, a glance at your notebook) are absolutely fine. it only pays attention to sustained patterns, not split-second things.",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-19",
+        "question": "13.19 does vibe record long videos of me while i'm learning?",
+        "answer": "\u00a7\nno. vibe does not continuously record videos of you.\nthe camera and microphone are used for real-time presence checks only.long recordings of your face or voice are not stored.when the lesson ends, the helper goes quiet too.all data is handled strictly in accordance with the consent terms shown when you signed up.\nthink of the helper as a quiet study partner sitting beside you \u2014 there if needed, invisible otherwise.",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-20",
+        "question": "13.20 what is the single most common avoidable mistake learners make?",
+        "answer": "\u00a7\nsitting with a window directly behind you during the day.\nthe room may feel bright to you, but your camera only sees a dark silhouette where your face should be. the helper then struggles to confirm your presence, and your lesson may pause or rewind.\nthe fix is simple: move so the window is to your side or in front of the laptop, not behind you. a lamp placed in front of you works just as well in the evening.",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-21",
+        "question": "13.21 why does the lesson keep pausing or restarting even when i'm paying attention?",
+        "answer": "\u00a7\nif a clip keeps stopping or going back to the start, the cause is almost always something small in your environment, not the platform itself. run through this checklist:\nyour face is too dark \u2192 add a lamp in front of you.your face is partly out of frame \u2192 raise the laptop or sit a bit closer to the camera.there are voices in the background \u2192 close the door, or move to a quieter room.you switched tabs or went idle \u2192 stay on the vibe tab; take breaks between clips, not during them.camera or mic permission dropped \u2192 check the lock icon in your browser's address bar and confirm both are set to \"allow\".",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-22",
+        "question": "13.22 can i read the quiz questions aloud or mutter to myself while watching?",
+        "answer": "\u00a7\nit's best not to. the microphone listens for sustained voices in the room, and reading aloud, muttering, or asking a roommate \"wait, what was that?\" can all be picked up as anomalies.\nthe simple habit is: watch in silence, answer in silence, and chat freely during your breaks between clips.",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-23",
+        "question": "13.23 can i study with a friend on camera since we're learning together?",
+        "answer": "\u00a7\nin most courses, no. only you \u2014 the registered learner \u2014 should be in the camera frame during a lesson. the helper checks that exactly one face is visible at a time.\ngroup study is genuinely a wonderful habit, just not inside a vibe session itself. a good way to do it:\nhop on a separate call with your friend on your phone or a second device.discuss concepts before or after a vibe lesson, not during it.return to vibe alone when you're ready to watch the clip and attempt the quiz.\n> \ud83d\udccc note: as explained in 12.17, the single-face-in-frame check is an instructor-controlled setting. a few courses (typically paired-learning or collaborative pilots) may explicitly relax this rule. do not assume that relaxation in one course applies to another \u2014 even on the same platform with the same login. always default to studying alone unless your instructor has clearly stated otherwise for that specific course.",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-24",
+        "question": "13.24 will i lose my progress if i clear my browser or reinstall it?",
+        "answer": "\u00a7\nno. your progress is saved on the server, tied to your registered email \u2014 not on your browser or your computer.\nso:\nrefreshing the page, clearing cache, switching browsers, or even reinstalling your browser will not wipe your progress.the moment you log back in with the same registered email, all your completed clips and quizzes will be exactly where you left them.\nwhen in doubt: log out, log back in.",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-25",
+        "question": "13.25 is there a recommended daily learning rhythm on vibe?",
+        "answer": "\u00a7\nyes \u2014 small, regular sessions work far better than long marathon sessions. a practical rhythm:\nshow up daily, even if only for thirty minutes. daily consistency beats a five-hour weekend cram.take breaks between clips, not during them. a clip is short \u2014 finish it first.treat each quiz as a gentle check-in, not a high-stakes test.for programmes with deadlines (such as internships or faculty cohorts), aim for the daily progress target announced by your programme team \u2014 typically around 3.33% per day.\n> \ud83d\udccc a note on milestones: the pacing above is a general guideline only. for any specific programme (vinternship cohort, faculty fdp, nptel internship, institutional pilot, etc.), the actual milestones, deadlines, and weekly progress targets will be announced by your instructors or programme team. always follow the milestone schedule communicated for your specific cohort \u2014 that takes precedence over the general guidance here.",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-13-26",
+        "question": "13.26 what should my \"study corner\" look like before i start a vibe session?",
+        "answer": "\u00a7\na vibe-friendly study spot needs only three things:\nlight in front of your face \u2014 a lamp or window facing you, never behind.just you in the camera frame \u2014 ask family, friends, or pets not to wander through.a reasonably quiet room \u2014 no tv, no music with words, no one else on a call nearby.\ntwo minutes of setup before you start saves a lot of small frustrations during the lesson.",
+        "section": "13",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-1",
+        "question": "14.1 is team formation compulsory?",
+        "answer": "\u00a7\nyes. all projects in phase 2 and phase 3 (some parts) must be completed in teams. every participant is required to be part of a team.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-2",
+        "question": "14.2 what is the size of a team?",
+        "answer": "\u00a7\nthe team size is fixed at four members. this is mandatory \u2014 you cannot have fewer or more members in a team at the time of final formation.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-3",
+        "question": "14.3 how are teams formed?",
+        "answer": "\u00a7\nfor students who joined on may 15 and 16: teams were formed through a structured activity.for students joining later: teams will be randomly assigned by the administration.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-4",
+        "question": "14.4 i started on may 15/16 but couldn't form a team during the activity. what happens now?",
+        "answer": "\u00a7\nyou will be randomly assigned to a team.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-5",
+        "question": "14.5 there was a typo in our email addresses during team formation. can we fix it?",
+        "answer": "\u00a7\nno action is required from your side. the administration will verify and match email ids with names before finalizing and locking teams.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-6",
+        "question": "14.6 i formed a team with only two members. will it be considered?",
+        "answer": "\u00a7\nno. teams with fewer than four members will be expanded by adding additional members to make a final team of four.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-7",
+        "question": "14.7 what if a team member leaves or becomes ineligible during phase 1?",
+        "answer": "\u00a7\nthe administration will attempt to assign a replacement member.if no replacement is found, you may continue as a team of three.you must inform the admin immediately, or the change will not be recognized.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-8",
+        "question": "14.8 can i form a team with someone from my own college?",
+        "answer": "\u00a7\nno. teams must consist of members from different institutions to encourage networking. exception: students from the same institution but different campuses/locations may be allowed.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-9",
+        "question": "14.9 can i form a team with students from my iit mbs cohort?",
+        "answer": "\u00a7\nno. you are encouraged to collaborate with participants outside your existing cohort.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-10",
+        "question": "14.10 can we change our team name after submission?",
+        "answer": "\u00a7\nyes, team names are tentative and can be changed. however, due to operational constraints, frequent changes are discouraged.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-11",
+        "question": "14.11 what if multiple teams choose the same name?",
+        "answer": "\u00a7\nteams will be distinguished using suffixes (e.g., team x-1, team x-2, etc.).",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-12",
+        "question": "14.12 what should i do if i face issues within my team?",
+        "answer": "\u00a7\nreport any concerns immediately to your assigned scholar/mentor. maintaining a safe and respectful environment is a priority.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-13",
+        "question": "14.13 how will i know who my mentor is?",
+        "answer": "\u00a7\nyour mentor will be the scholar assigned to the project your team is working on.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-14",
+        "question": "14.14 when will i know my team details?",
+        "answer": "\u00a7\nteam details are announced in the announcements section on samagama.in. log in and check regularly during working hours.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-15",
+        "question": "14.15 i received a team list email but my name is not included. what should i do?",
+        "answer": "\u00a7\nteam announcements are phased, so your name may appear in a later list.if your entire cohort has moved to team activities and you are still unassigned, raise the issue on yaksha or contact a scholar.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-16",
+        "question": "14.16 we selected project x as our top priority but were assigned project y. can we change it?",
+        "answer": "\u00a7\nno. project assignments are final and cannot be changed. allocation is done to ensure balanced distribution across projects.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-17",
+        "question": "14.17 i just started the internship. can i form my own team now?",
+        "answer": "\u00a7\nno. for later cohorts, teams will be randomly assigned. please wait for the official communication.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-18",
+        "question": "14.18 when do team activities begin?",
+        "answer": "\u00a7\nteam-based work begins in phase 2. during phase 1 (online coursework), you do not need to worry about team activities.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-19",
+        "question": "14.19 can i request a specific teammate after teams are assigned?",
+        "answer": "\u00a7\nno. team assignments are final and requests for changes are not entertained.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-20",
+        "question": "14.20 what happens if a team member is inactive or not contributing?",
+        "answer": "\u00a7\nyou should report the issue to your mentor/scholar early. prolonged inactivity may lead to administrative intervention.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-21",
+        "question": "14.21 can i switch teams if there are conflicts?",
+        "answer": "\u00a7\nteam switches are not allowed except in exceptional, admin-approved cases involving serious concerns.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-22",
+        "question": "14.22 will team performance affect individual evaluation?",
+        "answer": "\u00a7\nyes. while some components may be individual, team deliverables are a key part of evaluation.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-23",
+        "question": "14.23 how will communication happen within teams?",
+        "answer": "\u00a7\nteams self-organise internal coordination over linkedin or email only, limited to their own team members. whatsapp is not encouraged for team coordination \u2014 and it is not permitted to create a team whatsapp group (a four-person project team is still a \"subset of interns\", which is prohibited under \u00a76.1; a group of that form, if reported, will lead to immediate termination of the internship).\nofficial programme updates continue to come through the announcements section on samagama.in and yaksha chat \u2014 see \u00a76.1 for the full communication policy.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-24",
+        "question": "14.24 what if i miss the team allocation announcement?",
+        "answer": "\u00a7\nall programme updates are posted in the announcements section on samagama.in. log in and check regularly during working hours \u2014 this is the only channel for official notifications.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-25",
+        "question": "14.25 can a team be dissolved and reformed?",
+        "answer": "\u00a7\nno. once finalized, teams are locked and cannot be dissolved.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-26",
+        "question": "14.26 what happens if i drop out of the internship?",
+        "answer": "\u00a7\nyour team will be adjusted accordingly, and the remaining members may continue as a team of three or receive a replacement.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-14-27",
+        "question": "14.27 will we get time to get to know our teammates before phase 2?",
+        "answer": "\u00a7\nyes. there is typically a buffer period before phase 2 where teams can connect and prepare.",
+        "section": "14",
+        "source": "https://samagama.in/internship/faq"
+    },
+    {
+        "faq_id": "q-admin-1781782177-0",
+        "question": "What is the test admin question?",
+        "answer": "This is a test admin answer.",
+        "section": "admin",
+        "source": "manual",
+        "category": "general",
+        "tags": [
+            "admin",
+            "manual"
+        ],
+        "created_at": "2026-06-18T16:59:54.118121"
+    }
+]
